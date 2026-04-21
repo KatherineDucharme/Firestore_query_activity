@@ -6,7 +6,7 @@
 // config from the Firebase console.
 // ============================================================
 
-import { initializeApp } from "firebase/app";
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
 import {
   getFirestore,
   collection,
@@ -18,16 +18,17 @@ import {
   doc,
   arrayRemove,
   arrayUnion,
-} from "firebase/firestore";
+} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
 // ── YOUR FIREBASE CONFIG ──────────────────────────────────────
 const firebaseConfig = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_AUTH_DOMAIN",
-  projectId: "YOUR_PROJECT_ID",
-  storageBucket: "YOUR_STORAGE_BUCKET",
-  messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
-  appId: "YOUR_APP_ID",
+  apiKey: "AIzaSyCfPefNHwnOz5qoGqBJtPUB8dxAR9CbhO4",
+  authDomain: "firestore-query-activity-4a954.firebaseapp.com",
+  projectId: "firestore-query-activity-4a954",
+  storageBucket: "firestore-query-activity-4a954.firebasestorage.app",
+  messagingSenderId: "393037669032",
+  appId: "1:393037669032:web:8b9fd8eab4917051e0d89d",
+  measurementId: "G-XRHTME8EJC",
 };
 
 const app = initializeApp(firebaseConfig);
@@ -345,6 +346,6 @@ query9();
 // updateRealMadrid();
 // updateBarcelona();
 // updateRealMadridScorers();
-// updateBarcelonaScorers();
+//updateBarcelonaScorers();
 // addJerseyColors();
 // updateAwayColors();
